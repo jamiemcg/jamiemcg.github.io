@@ -7,6 +7,57 @@
     text-align: left;
 }
 
+.social-links a {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+.publication-list > .list-group-item {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tools-list .card .btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible,
+.publication-list > .list-group-item:hover,
+.publication-list > .list-group-item:focus-visible {
+    z-index: 1;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    transform: translateY(-6px);
+}
+
+.publication-list > .list-group-item:hover,
+.publication-list > .list-group-item:focus-visible,
+.tools-list .card .btn:hover,
+.tools-list .card .btn:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .social-links a,
+    .publication-list > .list-group-item,
+    .tools-list .card .btn {
+        transition: none;
+    }
+
+    .social-links a:hover,
+    .social-links a:focus-visible,
+    .publication-list > .list-group-item:hover,
+    .publication-list > .list-group-item:focus-visible,
+    .tools-list .card .btn:hover,
+    .tools-list .card .btn:focus-visible {
+        transform: none;
+    }
+}
+
 .publication {
     font-weight: bold;
 }
